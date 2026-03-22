@@ -6,6 +6,7 @@ Professional with experience in:
 * **Architectural Patterns →** Service Layer (Layered Architecture), Separation of Concerns (SoC), SOLID Principles;
 * **Relational Databases →** PostgreSQL;
 * **Database Migrations →** Alembic;
+* **DevOps & Deploy →** Docker, Docker Compose, Containerized Environment Management;
 * **Security & Auth →** OAuth2/JWT (Password Hashing with Passlib/Bcrypt);
 * **AI & Research →** Large Language Models (LLMs), Automated Clinical Examinations (OSCE automation);
 * **Design & Branding →** CorelDRAW, Adobe Photoshop, Adobe Illustrator.
@@ -26,11 +27,13 @@ Professional with experience in:
 
 ## 🚀 Featured Projects
 
-### 📦 StockFlow
-*Backend Inventory Management System*
-* Developed a robust REST API using **FastAPI** and **SQLModel**.
-* Implemented a professional **Service Layer** architecture to decouple business logic from API routes.
-* Managed database evolution with **Alembic** migrations.
+### 🏥 MediSync Pro
+*Professional Medical Management System*
+* Developed a high-concurrency REST API using **FastAPI** and **SQLModel** with **PostgreSQL**.
+* Implemented complex business logic for **Appointment Scheduling**, including validation to prevent double-bookings for both doctors and patients.
+* Built a robust security layer with **JWT Authentication** and **Role-Based Access Control (RBAC)** to ensure data privacy between different user types.
+* Utilized **Docker & Docker Compose** for a containerized development environment and **Alembic** for automated database versioning.
+* Applied professional **Service Layer** architecture to maintain data integrity.
 
 ### 🧠 Automated OSCE with LLM
 *Scientific Research - AI in Healthcare Education*
