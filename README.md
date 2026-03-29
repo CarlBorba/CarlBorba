@@ -27,15 +27,30 @@ Professional with experience in:
 
 ## 🚀 Featured Projects
 
-### 🏥 MediSync Pro
-*Professional Medical Management System*
-* Developed a high-concurrency REST API using **FastAPI** and **SQLModel** with **PostgreSQL**.
-* Implemented complex business logic for **Appointment Scheduling**, including validation to prevent double-bookings for both doctors and patients.
-* Built a robust security layer with **JWT Authentication** and **Role-Based Access Control (RBAC)** to ensure data privacy between different user types.
-* Utilized **Docker & Docker Compose** for a containerized development environment and **Alembic** for automated database versioning.
-* Applied professional **Service Layer** architecture to maintain data integrity.
-
 ### 🧠 Automated OSCE with LLM
 *Scientific Research - AI in Healthcare Education*
 * Researching the automation of Objective Structured Clinical Examinations (OSCE) using **Large Language Models**.
 * Building AI agents to simulate clinical scenarios and provide automated feedback.
+
+## 🩺 Automated OSCE with LLM
+**Scientific Research | AI in Healthcare Education**
+
+### 📌 The Challenge
+The **Objective Structured Clinical Examination (OSCE)** is essential for medical training, but the feedback loop is often delayed by weeks because professors must manually review hours of recorded consultations to provide critiques.
+
+### 💡 The Solution
+I developed an automated pipeline that provides **instant pedagogical feedback** on simulated consultations. By processing audio recordings through advanced AI models, the system identifies clinical errors and communication gaps immediately after the student finishes the encounter.
+
+
+
+### 🛠️ Technical Workflow
+* **Transcription:** Leverages **Whisper technology** to convert consultation audio into high-fidelity medical transcripts.
+* **LLM Correction:** Uses specialized **Prompt Engineering** and Large Language Models to analyze the transcript against standard clinical protocols.
+* **Automated Feedback:** Returns a detailed report of clinical errors and suggestions for improvement, bypassing the manual review bottleneck.
+* **Institutional Roadmap:** Designed for future integration into university medical hospitals to support large-scale clinical training.
+
+### 🚀 Tech Stack
+* **Speech-to-Text:** OpenAI Whisper.
+* **LLM Logic:** GPT-4 / LangChain (Learning Management Language integration).
+* **Backend:** FastAPI (Python) for high-speed audio processing and transcript analysis.
+* **Status:** Undergoing validation for implementation in university hospital settings.
