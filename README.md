@@ -27,12 +27,7 @@ Professional with experience in:
 
 ## 🚀 Featured Projects
 
-### 🧠 Automated OSCE with LLM
-*Scientific Research - AI in Healthcare Education*
-* Researching the automation of Objective Structured Clinical Examinations (OSCE) using **Large Language Models**.
-* Building AI agents to simulate clinical scenarios and provide automated feedback.
-
-## 🩺 Automated OSCE with LLM
+### 🩺 Automated OSCE with LLM
 **Scientific Research | AI in Healthcare Education**
 
 ### 📌 The Challenge
